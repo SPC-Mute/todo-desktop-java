@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>todo-desktop-java</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <nav class="navbar">
+    <div class="nav-inner">
+      <span class="nav-logo">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 01-2 2H5a2 2 0 01-2-2V5a2 2 0 012-2h11"/></svg>
+        todo-desktop-java
+      </span>
+      <div class="nav-links">
+        <a href="#funcionalidades">Funcionalidades</a>
+        <a href="#preview">Preview</a>
+        <a href="#executar">Executar</a>
+        <a href="#estrutura">Estrutura</a>
+        <a href="https://github.com/spcmute/todo-desktop-java" target="_blank" class="btn-github">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.745 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/></svg>
+          GitHub
+        </a>
+      </div>
+    </div>
+  </nav>
+
+  <header class="hero">
+    <div class="hero-inner">
+      <div class="hero-badge">Java 17 · Swing · JSON · JUnit 5</div>
+      <h1>Gerenciador<br/>de <span class="accent">Tarefas</span></h1>
+      <p class="hero-desc">
+        Aplicação desktop em Java Swing para organizar tarefas do dia a dia: prioridades, categorias, prazos e status, com persistência automática em arquivo JSON local — sem servidor, sem banco de dados.
+      </p>
+      <div class="hero-actions">
+        <a href="#executar" class="btn-primary">Como executar</a>
+        <a href="https://github.com/spcmute/todo-desktop-java" target="_blank" class="btn-outline">Ver no GitHub</a>
+      </div>
+    </div>
+    <div class="hero-code">
+      <div class="code-window">
+        <div class="code-header">
+          <span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span>
+          <span class="code-title">terminal</span>
+        </div>
+        <pre class="code-body"><span class="c-comment"># Compilar e gerar o jar executavel</span>
+<span class="c-cmd">$</span> mvn package
+
+<span class="c-comment"># Rodar a aplicacao</span>
+<span class="c-cmd">$</span> java -jar target/todo-desktop.jar
+
+<span class="c-comment"># Os dados ficam salvos automaticamente em</span>
+<span class="c-obj">~/.todo-desktop/tasks.json</span></pre>
+      </div>
+    </div>
+  </header>
+
+  <main class="main">
+
+    <!-- Funcionalidades -->
+    <section id="funcionalidades" class="section">
+      <div class="section-inner">
+        <h2 class="section-title">Funcionalidades</h2>
+        <div class="cards">
+          <div class="card">
+            <div class="card-icon blue">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 01-2 2H5a2 2 0 01-2-2V5a2 2 0 012-2h11"/></svg>
+            </div>
+            <h3>CRUD completo</h3>
+            <p>Criar, editar, excluir e marcar tarefas como concluídas diretamente na interface Swing.</p>
+          </div>
+          <div class="card">
+            <div class="card-icon green">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><path d="M14 2v6h6M16 13H8M16 17H8M10 9H8"/></svg>
+            </div>
+            <h3>Persistência em JSON</h3>
+            <p>Cada alteração é salva automaticamente em um arquivo local via Gson, sem necessidade de banco de dados.</p>
+          </div>
+          <div class="card">
+            <div class="card-icon orange">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.35-4.35"/></svg>
+            </div>
+            <h3>Busca e filtros</h3>
+            <p>Filtre por status, prioridade, categoria ou busque por texto no título e na descrição.</p>
+          </div>
+          <div class="card">
+            <div class="card-icon purple">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="M18 17V9M13 17V5M8 17v-4"/></svg>
+            </div>
+            <h3>Estatísticas</h3>
+            <p>Painel com total de tarefas, pendentes, em andamento, concluídas e atrasadas em tempo real.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Preview -->
+    <section id="preview" class="section section-alt">
+      <div class="section-inner">
+        <h2 class="section-title">Preview</h2>
+        <p class="section-subtitle">Exemplo de como a lista de tarefas aparece na janela principal.</p>
+
+        <div class="app-mock">
+          <div class="app-mock-header">
+            <span class="app-mock-title">Gerenciador de Tarefas</span>
+            <div class="app-mock-stats">
+              <span>Total: 4</span>
+              <span>Pendentes: 2</span>
+              <span>Em andamento: 1</span>
+              <span>Concluídas: 1</span>
+              <span>Atrasadas: 1</span>
+            </div>
+          </div>
+          <div class="app-mock-body">
+            <table class="mock-table">
+              <thead>
+                <tr><th>Título</th><th>Categoria</th><th>Prioridade</th><th>Status</th><th>Vencimento</th><th>Atrasada</th></tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Revisar relatório mensal</td><td>Trabalho</td>
+                  <td><span class="pill high">Alta</span></td>
+                  <td><span class="pill progress">Em andamento</span></td>
+                  <td>10/07/2026</td><td>-</td>
+                </tr>
+                <tr>
+                  <td>Pagar conta de luz</td><td>Pessoal</td>
+                  <td><span class="pill medium">Média</span></td>
+                  <td><span class="pill pending">Pendente</span></td>
+                  <td>28/06/2026</td><td><span class="pill overdue">Sim</span></td>
+                </tr>
+                <tr>
+                  <td>Estudar Java Streams</td><td>Estudos</td>
+                  <td><span class="pill low">Baixa</span></td>
+                  <td><span class="pill pending">Pendente</span></td>
+                  <td>-</td><td>-</td>
+                </tr>
+                <tr>
+                  <td>Comprar presente de aniversário</td><td>Pessoal</td>
+                  <td><span class="pill high">Alta</span></td>
+                  <td><span class="pill done">Concluída</span></td>
+                  <td>02/07/2026</td><td>-</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Executar -->
+    <section id="executar" class="section">
+      <div class="section-inner">
+        <h2 class="section-title">Como executar</h2>
+        <div class="steps">
+          <div class="step">
+            <div class="step-num">1</div>
+            <div class="step-body">
+              <h4>Clone o repositório</h4>
+              <pre class="inline-code">git clone https://github.com/spcmute/todo-desktop-java.git
+cd todo-desktop-java</pre>
+            </div>
+          </div>
+          <div class="step">
+            <div class="step-num">2</div>
+            <div class="step-body">
+              <h4>Rode os testes</h4>
+              <pre class="inline-code">mvn test</pre>
+              <p>14 testes cobrem as regras de negócio (TaskService) e a persistência JSON (JsonTaskRepository).</p>
+            </div>
+          </div>
+          <div class="step">
+            <div class="step-num">3</div>
+            <div class="step-body">
+              <h4>Gere o jar executável</h4>
+              <pre class="inline-code">mvn package</pre>
+              <p>Gera <code>target/todo-desktop.jar</code> com todas as dependências embutidas (Gson incluso).</p>
+            </div>
+          </div>
+          <div class="step">
+            <div class="step-num">4</div>
+            <div class="step-body">
+              <h4>Execute a aplicação</h4>
+              <pre class="inline-code">java -jar target/todo-desktop.jar</pre>
+              <p>Requer Java 17 ou superior instalado.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Estrutura -->
+    <section id="estrutura" class="section section-alt">
+      <div class="section-inner">
+        <h2 class="section-title">Estrutura do projeto</h2>
+        <div class="two-col">
+          <div>
+            <pre>src/main/java/com/spcmute/todoapp/
+├── Main.java
+├── model/
+│   ├── Task.java
+│   ├── Priority.java
+│   └── TaskStatus.java
+├── repository/
+│   ├── TaskRepository.java
+│   ├── JsonTaskRepository.java
+│   └── LocalDate(Time)Adapter.java
+├── service/
+│   ├── TaskService.java
+│   ├── TaskFilter.java
+│   └── TaskStats.java
+└── ui/
+    ├── MainFrame.java
+    ├── TaskDialog.java
+    ├── TaskTableModel.java
+    └── StatsPanel.java</pre>
+          </div>
+          <div>
+            <h3 class="sub-title">Camadas</h3>
+            <table class="table">
+              <thead>
+                <tr><th>Camada</th><th>Responsabilidade</th></tr>
+              </thead>
+              <tbody>
+                <tr><td><code>model</code></td><td>Entidades e enums do domínio</td></tr>
+                <tr><td><code>repository</code></td><td>Leitura/escrita do arquivo JSON via Gson</td></tr>
+                <tr><td><code>service</code></td><td>Validações, CRUD, filtros e estatísticas</td></tr>
+                <tr><td><code>ui</code></td><td>Janelas e componentes Swing</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <span>todo-desktop-java &mdash; Java 17 · Swing · Gson · JUnit 5</span>
+      <a href="https://github.com/spcmute/todo-desktop-java" target="_blank">Ver no GitHub</a>
+    </div>
+  </footer>
+
+</body>
+</html>
